@@ -1,0 +1,51 @@
+.content-wrapper {
+  background: #0056b3;
+  border-radius: 10px;
+  width: 80%;
+  outline: 3px solid rgb(25, 24, 24);
+}
+
+.reflection-text-wrapper {
+  background-color: #fffbc1;
+  flex-shrink: 1;
+  border-radius: 10px;
+  text-align: center;
+  outline: 3px solid rgb(25, 24, 24);
+}
+
+.reflection-text-wrapper p {
+  font-family: "Libre Baskerville", serif;
+  font-size: 13.5px;
+  color: black;
+}
+
+.bubble-circle {
+  position: fixed;
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.bubble1 {
+  width: 210px;
+  height: 210px;
+  background-color: #00eeff;
+  top: 15%;
+  left: -4rem;
+}
+
+.bubble2 {
+  width: 180px;
+  height: 180px;
+  background-color: #00eeff;
+  top: 20%;
+  right: -3rem;
+}
+
+.bubble3 {
+  width: 280px;
+  height: 280px;
+  background-color: #00eeff;
+  top: 80%;
+  left: -3rem;
+}

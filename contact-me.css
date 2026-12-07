@@ -1,0 +1,73 @@
+.content-wrapper {
+  background: #0056b3;
+  display: flex;
+  border-radius: 10px;
+  padding-bottom: 1.5rem;
+  outline: 3px solid rgb(25, 24, 24);
+}
+
+.contact {
+  min-width: 0;
+}
+
+.contact-title,
+.contact-info {
+  background-color: #fffbc1;
+  border: 3px solid rgb(25, 24, 24);
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.contact-title {
+  font-family: "Babylonica", cursive;
+  font-size: 2rem;
+  font-weight: 700;
+  padding: 5px;
+}
+
+.contact-info {
+  padding: 5px;
+  font-family: "Libre Baskerville", serif;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+.contact-info a {
+  color: black;
+}
+
+.contact-info .phone {
+  text-decoration: none;
+}
+
+.bubble-circle {
+  position: fixed;
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.bubble1 {
+  width: 210px;
+  height: 210px;
+  background-color: #00eeff;
+  top: 15%;
+  left: -4rem;
+}
+
+.bubble2 {
+  width: 200px;
+  height: 200px;
+  background-color: #00eeff;
+  top: 30%;
+  right: -3rem;
+}
+
+.bubble3 {
+  width: 280px;
+  height: 280px;
+  background-color: #00eeff;
+  top: 80%;
+  left: 3-rem;
+}

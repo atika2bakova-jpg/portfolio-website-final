@@ -1,0 +1,58 @@
+.rectangle-wrapper {
+  display: flex;
+  width: 80%;
+  max-width: 1000px;
+  gap: 1.6rem;
+  background: #0056b3;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  margin: 25px auto;
+  outline: 3px solid rgb(25, 24, 24);
+}
+
+.rectangle1,
+.rectangle2,
+.rectangle3 {
+  width: 100%;
+  min-height: 140px;
+  background-color: #fffbc1;
+  border: 3px solid rgb(25, 24, 24);
+  border-radius: 8px;
+  box-sizing: border-box;
+  text-align: center;
+  margin: auto;
+  font-size: 14px;
+  justify-content: center;
+  align-items: center;
+}
+
+.rectangle-wrapper p {
+  margin: 0;
+}
+
+.bubble-circle {
+  position: fixed;
+  border-radius: 50%;
+}
+
+.bubble1 {
+  width: 230px;
+  height: 230px;
+  top: 22%;
+  left: 7rem;
+}
+
+.bubble2 {
+  width: 200px;
+  height: 200px;
+  right: -3rem;
+}
+
+.bubble3 {
+  width: 280px;
+  height: 280px;
+  background-color: #00eeff;
+  top: 80%;
+  left: -3rem;
+}
